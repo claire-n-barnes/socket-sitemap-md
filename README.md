@@ -1,0 +1,1 @@
+Connects to a Unix socket serving env templates and sitemap URLs, skips hash-commented lines, and writes a Markdown validation table.
